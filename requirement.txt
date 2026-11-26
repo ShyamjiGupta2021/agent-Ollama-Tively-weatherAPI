@@ -1,0 +1,11 @@
+python-dotenv
+langchain
+langchain-ollama
+pypdf 
+langgraph
+langchain-community
+langchain-huggingface
+langchain-chroma
+youtube-transcript-api
+duckduckgo-search
+langchain-tavily    
